@@ -1,0 +1,9 @@
+[
+  {"id":1,"nome":"Peito e tríceps","grupoMuscular":"Peito","exercicios":[
+    {"id":1,"nome":"Supino reto","series":4,"repeticoes":10,"cargaKg":40.0},
+    {"id":2,"nome":"Tríceps corda","series":3,"repeticoes":12,"cargaKg":20.0}]},
+  {"id":2,"nome":"Costas e bíceps","grupoMuscular":"Costas","exercicios":[
+    {"id":3,"nome":"Puxada frontal","series":4,"repeticoes":10,"cargaKg":40.0}]},
+  {"id":3,"nome":"Pernas e ombros","grupoMuscular":"Pernas","exercicios":[
+    {"id":4,"nome":"Agachamento","series":4,"repeticoes":10,"cargaKg":40.0}]}
+]
